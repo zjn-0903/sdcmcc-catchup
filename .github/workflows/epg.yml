@@ -1,10 +1,12 @@
 name: epg
 
-# 山东IPTV 手机版 · 节目单同步（每 8 小时）
+# 山东IPTV 手机版 · 节目单瘦身（每 8 小时）
 #
-# 直接把 sggc 的原版节目单同步到 epg/sdcmcc-epg.xml.gz（不瘦身）。
-# 原版是标准 XMLTV（每条 programme 都有完整 title/desc 与闭合标签），
-# 客户端已验证可解析 12 万条；瘦身版曾出现"只解析出 1 条"的问题，故不再裁切。
+# 从 sggc 拉完整节目单（3.8 MB / 598 频道），按 playlist-catchup.m3u 里的 tvg-id 裁成
+# 只含我们这些频道的版本（~1.8 MB / 152 频道 / 4.6 万条），保留全部 7 天历史。
+#
+# 注：tools/trim_epg.py 已修好——旧版只写 <programme> 开始行，丢了内容和 </programme>
+# 闭合标签，客户端解析器只读到 1 条就停。现在写入完整节目块。
 
 on:
   schedule:
@@ -19,21 +21,28 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  sync:
+  trim:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
-      - name: 下载 sggc 节目单（原样）
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 下载并瘦身
         run: |
-          mkdir -p epg
-          curl -fsSL --retry 3 --retry-delay 5 --max-time 300 \
-            "https://gcore.jsdelivr.net/gh/sggc/SD-EPG@main/EPG/sggc-desc.xml.gz" \
-            -o epg/sdcmcc-epg.xml.gz
+          python tools/trim_epg.py \
+            --playlist playlist-catchup.m3u \
+            --source "https://gcore.jsdelivr.net/gh/sggc/SD-EPG@main/EPG/sggc-desc.xml.gz" \
+            --out epg/sdcmcc-epg.xml.gz
+
+      - name: 产物自检
+        run: |
           size=\$(stat -c%s epg/sdcmcc-epg.xml.gz)
           echo "产物 \$size 字节"
-          if [ "\$size" -lt 1000000 ]; then
+          if [ "\$size" -lt 500000 ]; then
             echo "::error::节目单异常偏小（\$size 字节），未提交"
             exit 1
           fi
