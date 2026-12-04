@@ -104,6 +104,7 @@ def trim(xml_path: str, out_path: str, want_ids, want_names) -> tuple[int, int]:
     gz_out = gzip.GzipFile(filename="", mode="wb", fileobj=raw_out, mtime=0, compresslevel=9)
     dst = io.TextIOWrapper(gz_out, encoding="utf-8", newline="\n")
     with open(xml_path, "r", encoding="utf-8", errors="replace") as src, dst:
+        keeping_prog = False
         for line in src:
             t = line.strip()
             if t.startswith("<tv"):
@@ -129,9 +130,16 @@ def trim(xml_path: str, out_path: str, want_ids, want_names) -> tuple[int, int]:
                 continue
             if t.startswith("<programme"):
                 m = PROGRAMME_CHANNEL.search(line)
-                if m and m.group(1) in keep:
+                keeping_prog = bool(m and m.group(1) in keep)
+                if keeping_prog:
                     dst.write(line)
+                continue
+            if keeping_prog:
+                dst.write(line)
+                if t == "</programme>":
+                    keeping_prog = False
                     n_pr += 1
+                continue
         dst.write("</tv>\n")
     return n_ch, n_pr
 
