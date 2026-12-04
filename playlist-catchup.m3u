@@ -1,0 +1,565 @@
+#EXTM3U x-tvg-url="https://cdn.jsdelivr.net/gh/zjn-0903/sdcmcc-catchup@main/epg/sdcmcc-epg.xml.gz"
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/8012e03f14325ee4004d53698e20451410923.png" tvg-chno="1" tvg-id="CCTV1" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000311/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-1 综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000311/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/f62ceb780275a736fce1d961ef085be111715.png" tvg-chno="2" tvg-id="CCTV2" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000317/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-2 财经
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000317/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/50bfe1397041bec7001f1232f6cb438e11583.png" tvg-chno="3" tvg-id="CCTV3" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000359/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-3 综艺
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000359/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/f9da9736d74e80e24c82febc3374104c56778.png" tvg-chno="4" tvg-id="CCTV4" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000320/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-4 中文国际
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000320/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/2202f944eeafed1f95cd17ce2821f8cb14493.png" tvg-chno="5" tvg-id="CCTV4欧洲" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000350/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-4 中文国际(欧洲)
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000350/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/9044607dd4a5774b63e45156e1d0631513764.png" tvg-chno="6" tvg-id="CCTV4美洲" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000351/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-4 中文国际(美洲)
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000351/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/8f763419c387b75ff541a40ef8ee378310701.png" tvg-chno="8" tvg-id="CCTV5" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000360/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-5 体育
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000360/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/d317fc9ce30ece9d8ac473e591cf945314058.png" tvg-chno="9" tvg-id="CCTV5+" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000316/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-5+ 体育赛事
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000316/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/752aebe97555a04e31207c2ab7510b3411294.png" tvg-chno="10" tvg-id="CCTV6" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000361/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-6 电影
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000361/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/1cc7ec9e17b36073d75da772168a98e712764.png" tvg-chno="11" tvg-id="CCTV7" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000318/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-7 国防军事
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000318/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/f4f75a8bff4d91a10eefab06d50df7bd12276.png" tvg-chno="12" tvg-id="CCTV8" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000362/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-8 电视剧
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000362/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/2a47461900d93796af1a6a716c3c4d7911651.png" tvg-chno="13" tvg-id="CCTV9" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000319/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-9 纪录
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000319/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/a172614b8b469563dd21d5bbeec1097812906.png" tvg-chno="14" tvg-id="CCTV10" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000321/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-10 科教
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000321/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/3f6b1674aa8cef256597a6546cd747f411205.png" tvg-chno="15" tvg-id="CCTV11" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000344/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-11 戏曲
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000344/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/4a64c3a6b2a40cf7df17423970e21eec13627.png" tvg-chno="16" tvg-id="CCTV12" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000322/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-12 社会与法
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000322/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/33a4728013c81bf4f7d4b279d052bd1811682.png" tvg-chno="17" tvg-id="CCTV13" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000345/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-13 新闻
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000345/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/69cdd282e9c0fee7ed62b79f2f6d9cdb10115.png" tvg-chno="18" tvg-id="CCTV14" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000323/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-14 少儿
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000323/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/10ead24bb612f8748e413c4bd311aca811069.png" tvg-chno="19" tvg-id="CCTV15" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000346/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-15 音乐
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000346/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/cc7dffe8051b2edc28029a20989d9f1714087.png" tvg-id="364" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000364/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-16 奥林匹克
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000364/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/ec855cdeffcc74a786d1ab52fcf17d3412857.png" tvg-chno="20" tvg-id="CCTV17" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000303/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-17 农业农村
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000303/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/7d5b1923ff490d23823d48a8dc19964017861.png" tvg-chno="21" tvg-id="中国教育一套" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000076/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CETV-1
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000076/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/1eccd9c975514208cdc1daaefd8059c75003.png" tvg-chno="22" tvg-id="中国教育2台" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000077/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CETV-2
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000077/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/f187559bbba91d94d88ec32773d5d8f94886.png" tvg-chno="23" tvg-id="中国教育4台" group-title="中央" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000666/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CETV-4
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000666/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/0e2de9a42f5014ef352a26ceaf584c4a51252.png" tvg-chno="24" tvg-id="山东卫视" group-title="山东省" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000301/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",山东卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000301/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/ecc2b017032ced6a902fd07a2176f1e827057.png" tvg-chno="25" tvg-id="山东教育" group-title="山东省" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000331/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",山东教育卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000331/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/9bccf829886a6be4fefa85eae0c652ca169229.png" tvg-chno="26" tvg-id="山东新闻" group-title="山东省" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000314/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",山东新闻
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000314/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/b2e7c6a675b6f8e5f90abb4b5685e0a9162663.png" tvg-chno="27" tvg-id="山东齐鲁" group-title="山东省" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000313/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",山东齐鲁
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000313/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/7217e44548f06bd1175430e0665e8107159970.png" tvg-chno="28" tvg-id="山东生活" group-title="山东省" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000336/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",山东生活
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000336/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/3864d84e2fc790462f83ae459e36edd0163649.png" tvg-chno="29" tvg-id="山东综艺" group-title="山东省" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000338/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",山东综艺
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000338/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/7af959422e64717d8b08e54e45ce0d3e167395.png" tvg-chno="30" tvg-id="山东农科" group-title="山东省" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000339/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",山东农科
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000339/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/55a83431b71f97dcc38cb3b5c2708b8b158918.png" tvg-chno="31" tvg-id="山东少儿" group-title="山东省" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000340/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",山东少儿
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000340/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/bf83ece16eec3ff8a0aacb153bc0bcbe165125.png" tvg-chno="32" tvg-id="山东体育" group-title="山东省" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000315/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",山东体育休闲
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000315/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/c29fba7ab867b76a8698ea0068355842167063.png" tvg-chno="33" tvg-id="山东文旅" group-title="山东省" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000337/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",山东文旅
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000337/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/50cee9d83d5660a80805b37dd9d06ad030544.png" tvg-chno="34" tvg-id="700" group-title="山东省" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000700/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",山东居家购物
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000700/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/f348d7fc6b1278296c2cd25b06d102ae14696.png" tvg-chno="7" tvg-id="CCTV4K" group-title="4K" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000382/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-4K 超高清
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000382/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/cc7dffe8051b2edc28029a20989d9f1714087.png" tvg-id="365" group-title="4K" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000365/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CCTV-16 奥林匹克 4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000365/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/1c7068656787c24fc52d825b613169d3101126.png" tvg-chno="35" tvg-id="山东卫视4K" group-title="4K" catchup="default" catchup-source="http://39.134.144.6:8089/PLTV/88888888/224/3221226760/index.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",山东卫视-4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000005/index.m3u8
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503297087448550656.png" tvg-chno="36" tvg-id="江苏卫视4K" group-title="4K" catchup="default" catchup-source="http://39.134.144.6:8089/PLTV/88888888/224/3221226778/index.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",江苏卫视-4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000007/index.m3u8
+#EXTINF:-1 tvg-logo="https://xiangce-1251040110.file.myqcloud.com/images/81/agressor/2026/12/LBL7Y27Z87r56B7ra7bjMFM6a7DG75.png" tvg-chno="37" tvg-id="湖南卫视4K" group-title="4K" catchup="default" catchup-source="http://39.134.144.6:8089/PLTV/88888888/224/3221226783/index.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",湖南卫视-4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000006/index.m3u8
+#EXTINF:-1 tvg-logo="https://qnm.hunliji.com/FubvSDeEJH37RlgmtFsXXDKGlOvD" tvg-chno="38" tvg-id="浙江卫视4K" group-title="4K" catchup="default" catchup-source="http://39.134.144.6:8089/PLTV/88888888/224/3221226776/index.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",浙江卫视-4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000008/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/ffee7cc9d7fdfec0b4ae262d84cabde848601.png" tvg-chno="39" tvg-id="东方卫视4K" group-title="4K" catchup="default" catchup-source="http://39.134.144.6:8089/PLTV/88888888/224/3221226786/index.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",东方卫视-4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000009/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/982971c4fbe18adb225525022e5c3ccf14511.png" tvg-chno="40" tvg-id="四川卫视4K" group-title="4K" catchup="default" catchup-source="http://39.134.144.6:8089/PLTV/88888888/224/3221226781/index.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",四川卫视-4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000010/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/467b0ffce3ea8c36a1148c3dea42415b57072.png" tvg-chno="41" tvg-id="北京卫视4K" group-title="4K" catchup="default" catchup-source="http://39.134.144.6:8089/PLTV/88888888/224/3221226733/index.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京卫视-4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000001/index.m3u8
+#EXTINF:-1 tvg-logo="https://qnm.hunliji.com/FhyJY_0ObR87MyxaJy2vw1VadLIb" tvg-chno="42" tvg-id="深圳卫视4K" group-title="4K" catchup="default" catchup-source="http://39.134.144.6:8089/PLTV/88888888/224/3221226736/index.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",深圳卫视-4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000004/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/2780dadcba0408be9dfd757da809e6c895531.png" tvg-chno="43" tvg-id="广东卫视4K" group-title="4K" catchup="default" catchup-source="http://39.134.144.6:8089/PLTV/88888888/224/3221226741/index.m3u8?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",广东卫视-4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000003/index.m3u8
+#EXTINF:-1 tvg-logo="https://img3.tuhu.org/comment/-fehhUeEHn4jACmipu8XHA_w380_h180.png@100Q.png" tvg-id="贵州卫视4K" group-title="4K" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000012/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",贵州卫视-4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000012/index.m3u8
+#EXTINF:-1 tvg-logo="https://img3.tuhu.org/comment/1u6zc-mSPw682-Lbl6AapQ_w800_h303.png@100Q.png" tvg-id="辽宁卫视4K" group-title="4K" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000013/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",辽宁卫视-4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000013/index.m3u8
+#EXTINF:-1 tvg-logo="https://img1.tuhu.org/comment/nneRh2wlAsWwrGiCwLV8ZQ_w800_h189.png@100Q.png" tvg-id="重庆卫视4K" group-title="4K" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000014/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",重庆卫视-4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000014/index.m3u8
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503297294219349760.png" tvg-id="江西卫视4K" group-title="4K" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000015/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",江西卫视-4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000015/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/ad1dc38867f5261123133e5520467cef321263.png" tvg-id="天津卫视4K" group-title="4K" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000016/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",天津卫视-4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000016/index.m3u8
+#EXTINF:-1 tvg-logo="https://qnm.hunliji.com/FiyvVbhrXPnoFgHb3yxXrvQPn5q9" tvg-chno="44" tvg-id="湖南卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000324/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",湖南卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000324/index.m3u8
+#EXTINF:-1 tvg-logo="https://qnm.hunliji.com/FklC5tVk_FoIjnerQUfmtziWkf7M" tvg-chno="45" tvg-id="浙江卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000305/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",浙江卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000305/index.m3u8
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503297019228196608.png" tvg-chno="46" tvg-id="江苏卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000304/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",江苏卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000304/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/3bbaa24fb8ff22de854e098c092e280a25994.png" tvg-chno="47" tvg-id="东方卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000309/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",东方卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000309/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/9c6f824c4027d0e4cea602dff555a0ed22380.png" tvg-chno="48" tvg-id="北京卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000302/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",北京卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000302/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/7a5443abc3b72e1393eaf4dfae3d87e332931.png" tvg-chno="49" tvg-id="安徽卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000328/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",安徽卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000328/index.m3u8
+#EXTINF:-1 tvg-logo="https://qnm.hunliji.com/Fqb8WVbuhyIFsBxGzCfMiphIXo2V" tvg-chno="50" tvg-id="深圳卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000308/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",深圳卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000308/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/66642eaced53a95c7af368244e7dd47621240.png" tvg-chno="51" tvg-id="广东卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000307/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",广东卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000307/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/779e50a5ba5f3c73b3ac0bebda26823138802.png" tvg-chno="52" tvg-id="天津卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000327/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",天津卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000327/index.m3u8
+#EXTINF:-1 tvg-logo="https://qnm.hunliji.com/FlLNINNzYcgWqgqJaV4XgLqeUIRl" tvg-chno="53" tvg-id="湖北卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000325/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",湖北卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000325/index.m3u8
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503297237050985728.png" tvg-chno="54" tvg-id="江西卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000335/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",江西卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000335/index.m3u8
+#EXTINF:-1 tvg-logo="https://xximg1.meitudata.com/wechat-program/6b0dadc5d586dt84a8etl5395.png" tvg-chno="55" tvg-id="河北卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000330/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",河北卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000330/index.m3u8
+#EXTINF:-1 tvg-logo="https://xximg1.meitudata.com/wechat-program/6b0dadd216439doh2i989a2852.png" tvg-chno="56" tvg-id="河南卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000358/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",河南卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000358/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/abd86e688bfb6332af84b0de905b5de113370.png" tvg-chno="57" tvg-id="四川卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000348/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",四川卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000348/index.m3u8
+#EXTINF:-1 tvg-logo="https://img3.tuhu.org/comment/Z4Qj0vM8qkJ-orrFHSPXiQ_w615_h299.png@100Q.png" tvg-chno="58" tvg-id="重庆卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000341/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",重庆卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000341/index.m3u8
+#EXTINF:-1 tvg-logo="https://img3.tuhu.org/comment/GT4ucSrN2h7gSs1BmW6kfA_w300_h180.png@100Q.png" tvg-chno="59" tvg-id="辽宁卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000326/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",辽宁卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000326/index.m3u8
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503300490396438144.png" tvg-chno="60" tvg-id="黑龙江卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000306/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",黑龙江卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000306/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/82311a69c4c4967654fb697f0fabbd9722771.png" tvg-chno="61" tvg-id="吉林卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000363/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",吉林卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000363/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/4801c5b54f80538dc024bd35b9f60ffc22229.png" tvg-chno="62" tvg-id="东南卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000310/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",东南卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000310/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/d93c897e01eda75c8b1aa669d0430b9d21651.png" tvg-chno="63" tvg-id="广西卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000368/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",广西卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000368/index.m3u8
+#EXTINF:-1 tvg-logo="https://img3.tuhu.org/comment/Hke_cJdNHVZsZxgla5bA-g_w300_h180.png@100Q.png" tvg-chno="64" tvg-id="贵州卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000329/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",贵州卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000329/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/90a5e0e95fb70fd929a26f8c35aada7327469.png" tvg-chno="65" tvg-id="云南卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000367/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",云南卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000367/index.m3u8
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503300503390391936.png" tvg-chno="66" tvg-id="陕西卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000029/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",陕西卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000397/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/4aa6a201c0d22df406ecc95c61490f7788562.png" tvg-chno="67" tvg-id="农林卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000072/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",农林卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000072/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/cfd618bd16416c76f513c283b0a66aef5202.png" tvg-chno="68" tvg-id="山西卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000032/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",山西卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000032/index.m3u8
+#EXTINF:-1 tvg-logo="https://xiangce-1251040110.file.myqcloud.com/images/81/agressor/2026/12/flZp9Tt3zJYRym4sMzB2w3st2qTS23.png" tvg-chno="69" tvg-id="甘肃卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000349/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",甘肃卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000349/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/84b064b77ab06038b3f6fbb64c9375d720338.png" tvg-chno="70" tvg-id="宁夏卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000395/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",宁夏卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000395/index.m3u8
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503300500445990528.png" tvg-chno="71" tvg-id="青海卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000366/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",青海卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000366/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/77b9dd8942ad89d05aed9779a5dea7eb28654.png" tvg-chno="72" tvg-id="内蒙古卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000040/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",内蒙古卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000398/index.m3u8
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503297724202618112.png" tvg-chno="73" tvg-id="新疆卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000393/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",新疆卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000393/index.m3u8
+#EXTINF:-1 tvg-logo="https://xiangce-1251040110.file.myqcloud.com/images/81/agressor/2026/12/E77pCYHxVOP55O5VvVOpvO77iOI7lC.png" tvg-chno="74" tvg-id="西藏卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000392/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",西藏卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000392/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/67de598f36f15cac5708b667494ed04b29729.png" tvg-chno="75" tvg-id="兵团卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000071/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",兵团卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000394/index.m3u8
+#EXTINF:-1 tvg-logo="https://qnm.hunliji.com/FoMqUSBcnwl4fgeCogQMdo2Goya2" tvg-chno="76" tvg-id="海南卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000347/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",海南卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000347/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/3d1c4632b92df64c800ed99376220b5323523.png" tvg-chno="77" tvg-id="三沙卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000078/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",三沙卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000078/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/80027cbed0944c27af3d8d35364050f719886.png" tvg-chno="78" tvg-id="厦门卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000075/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",厦门卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000075/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/b3e36cb332dfc7630a7f12099735000f46432.png" tvg-chno="79" tvg-id="延边卫视" group-title="各卫视" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000668/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",延边卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000668/index.m3u8
+#EXTINF:-1 tvg-logo="https://xximg1.meitudata.com/wechat-program/6b0dae248581cnj8k8qcm27146.png" tvg-chno="80" tvg-id="济南新闻" group-title="地市县台" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000312/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",济南新闻综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000312/index.m3u8
+#EXTINF:-1 tvg-logo="https://xximg1.meitudata.com/wechat-program/6b0dae008453ffo6dyoj1n7276.png" tvg-chno="81" tvg-id="济南生活" group-title="地市县台" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000063/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",济南生活
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000063/index.m3u8
+#EXTINF:-1 tvg-logo="https://xximg1.meitudata.com/wechat-program/6b0dade125e62k3re03e7v97.png" tvg-chno="82" tvg-id="济南都市" group-title="地市县台" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000062/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",济南都市
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000062/index.m3u8
+#EXTINF:-1 tvg-logo="https://xximg1.meitudata.com/wechat-program/6b0dadf17e2689s7illigj1850.png" tvg-chno="83" tvg-id="济南教育" group-title="地市县台" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000069/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",济南教育
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000069/index.m3u8
+#EXTINF:-1 tvg-logo="https://xximg1.meitudata.com/wechat-program/6b0dae1017182r3azer0dv9187.png" tvg-chno="84" tvg-id="64" group-title="地市县台" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000064/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",济南文旅体育
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000064/index.m3u8
+#EXTINF:-1 tvg-logo="https://qnm.hunliji.com/Fv2YsqQp-tibrhmqOMiOQPC9UkLP" tvg-chno="85" tvg-id="济南鲁中" group-title="地市县台" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000244/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",济南鲁中
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000244/index.m3u8
+#EXTINF:-1 tvg-chno="87" tvg-id="1105" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504671525586867200.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001105/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",历城综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001105/index.m3u8
+#EXTINF:-1 tvg-chno="88" tvg-id="1018" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504678053656138496.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001018/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",长清综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001018/index.m3u8
+#EXTINF:-1 tvg-chno="89" tvg-id="1073" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504678002238165760.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001073/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",章丘综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001073/index.m3u8
+#EXTINF:-1 tvg-chno="90" tvg-id="1030" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504677946411979520.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001030/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",济阳综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001030/index.m3u8
+#EXTINF:-1 tvg-chno="91" tvg-id="1115" group-title="地市县台" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001115/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",莱钢电视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001115/index.m3u8
+#EXTINF:-1 tvg-chno="92" tvg-id="1050" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504677880368468992.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001050/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",平阴综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001050/index.m3u8
+#EXTINF:-1 tvg-chno="93" tvg-id="商河综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504677816250143488.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001008/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",商河综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001008/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/ec32d8c67ab4a43ba5b3d0e634a72ef0199115.png" tvg-chno="94" tvg-id="青岛QTV-1" group-title="地市县台" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00000500/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",青岛新闻综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000500/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/370dd80b3e0530d6d06b1b2cdb585b8d179125.png" tvg-chno="95" tvg-id="青岛QTV-2" group-title="地市县台" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00000501/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",青岛经济生活
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000501/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/b0c211e4192a7f95f36e667644ba3218188387.png" tvg-chno="96" tvg-id="青岛QTV-3" group-title="地市县台" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00000502/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",青岛文旅体育
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000502/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/c92b91dc6f56477b110dbeed1ab6eb8a190426.png" tvg-chno="97" tvg-id="青岛QTV-4" group-title="地市县台" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00000503/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",青岛银色年华
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000503/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/e30c31e749a0756c3baba70ff6b43566171927.png" tvg-chno="98" tvg-id="青岛QTV-5" group-title="地市县台" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00000505/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",青岛教育
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000505/index.m3u8
+#EXTINF:-1 tvg-chno="99" tvg-id="胶州综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504678337832817664.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001074/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",胶州综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001074/index.m3u8
+#EXTINF:-1 tvg-chno="100" tvg-id="莱西综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504678374621057920.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001067/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",莱西综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001067/index.m3u8
+#EXTINF:-1 tvg-chno="251" tvg-id="1022" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504678262163378944.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001022/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",崂山综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001022/index.m3u8
+#EXTINF:-1 tvg-chno="252" tvg-id="1080" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504678199500477184.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001080/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",即墨新闻
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001080/index.m3u8
+#EXTINF:-1 tvg-chno="253" tvg-id="1086" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504678427632866176.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001086/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",黄岛综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001086/index.m3u8
+#EXTINF:-1 tvg-chno="254" tvg-id="1087" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504678427632866176.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001087/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",黄岛生活
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001087/index.m3u8
+#EXTINF:-1 tvg-chno="255" tvg-id="1054" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504678301828912128.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001054/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",平度综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001054/index.m3u8
+#EXTINF:-1 tvg-chno="101" tvg-id="淄博新闻综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504679172587393792.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000292/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",淄博新闻综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000292/index.m3u8
+#EXTINF:-1 tvg-chno="102" tvg-id="淄博民生" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504679172587393792.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000294/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",淄博民生
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000294/index.m3u8
+#EXTINF:-1 tvg-chno="103" tvg-id="淄博影视" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504679172587393792.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001037/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",淄博影视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001037/index.m3u8
+#EXTINF:-1 tvg-chno="104" tvg-id="淄博文旅" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504679172587393792.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000293/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",淄博文旅
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000293/index.m3u8
+#EXTINF:-1 tvg-chno="105" tvg-id="1007" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504680666841748224.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001007/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",淄川新闻
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001007/index.m3u8
+#EXTINF:-1 tvg-chno="106" tvg-id="张店综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504679168137237248.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001012/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",张店
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001012/index.m3u8
+#EXTINF:-1 tvg-chno="107" tvg-id="1021" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504683503315325952.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001021/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",临淄TV-1
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001021/index.m3u8
+#EXTINF:-1 tvg-chno="108" tvg-id="周村新闻" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504679170444104576.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001019/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",周村新闻
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001019/index.m3u8
+#EXTINF:-1 tvg-chno="109" tvg-id="1023" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504679151724925824.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001023/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",高青综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001023/index.m3u8
+#EXTINF:-1 tvg-chno="110" tvg-id="沂源综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504679166149137408.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001002/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",沂源综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001002/index.m3u8
+#EXTINF:-1 tvg-chno="256" tvg-id="1020" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504679158138016640.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001020/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",桓台综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001020/index.m3u8
+#EXTINF:-1 tvg-chno="111" tvg-id="枣庄新闻综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504680685707727872.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001025/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",枣庄新闻综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001025/index.m3u8
+#EXTINF:-1 tvg-chno="112" tvg-id="1026" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504680685707727872.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001026/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",枣庄经济生活
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001026/index.m3u8
+#EXTINF:-1 tvg-chno="113" tvg-id="1028" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504680724349850496.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001028/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",滕州综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001028/index.m3u8
+#EXTINF:-1 tvg-chno="114" tvg-id="东营新闻" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504680749062689536.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000226/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",东营新闻
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000226/index.m3u8
+#EXTINF:-1 tvg-chno="115" tvg-id="东营公共" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504680749062689536.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000227/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",东营公共
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000227/index.m3u8
+#EXTINF:-1 tvg-chno="257" tvg-id="1043" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504680779119072256.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001043/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",广饶综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001043/index.m3u8
+#EXTINF:-1 tvg-chno="116" tvg-id="烟台新闻" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504680901810852864.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00000280/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",烟台新闻
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000280/index.m3u8
+#EXTINF:-1 tvg-chno="117" tvg-id="烟台影视" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504680901810852864.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00000283/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",烟台影视
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000283/index.m3u8
+#EXTINF:-1 tvg-chno="118" tvg-id="烟台经济" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504680901810852864.png",烟台经济
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000282/index.m3u8
+#EXTINF:-1 tvg-chno="119" tvg-id="烟台公共" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504680901810852864.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00000281/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",烟台公共
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000281/index.m3u8
+#EXTINF:-1 tvg-chno="120" tvg-id="招远综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504680799889265536.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001113/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",招远综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001113/index.m3u8
+#EXTINF:-1 tvg-chno="121" tvg-id="1055" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504680826091082752.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001055/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",栖霞综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001055/index.m3u8
+#EXTINF:-1 tvg-chno="258" tvg-id="1088" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681022011216640.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001088/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",蓬莱综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001088/index.m3u8
+#EXTINF:-1 tvg-chno="259" tvg-id="1090" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681044924699520.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001090/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",长岛综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001090/index.m3u8
+#EXTINF:-1 tvg-chno="260" tvg-id="1091" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504680844806067072.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001091/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",海阳综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001091/index.m3u8
+#EXTINF:-1 tvg-chno="261" tvg-id="1092" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504680844806067072.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001092/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",海阳综艺
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001092/index.m3u8
+#EXTINF:-1 tvg-chno="262" tvg-id="1076" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504680993070519040.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001076/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",牟平综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001076/index.m3u8
+#EXTINF:-1 tvg-chno="263" tvg-id="1077" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504680993070519040.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001077/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",牟平生活
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001077/index.m3u8
+#EXTINF:-1 tvg-chno="122" tvg-id="潍坊新闻综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681214504604416.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00000215/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",潍坊新闻
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000215/index.m3u8
+#EXTINF:-1 tvg-chno="123" tvg-id="217" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681175233336192.png",潍坊影视
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000217/index.m3u8
+#EXTINF:-1 tvg-chno="124" tvg-id="218" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681193558250240.png",潍坊文旅
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000218/index.m3u8
+#EXTINF:-1 tvg-chno="125" tvg-id="216" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681237451641600.png",潍坊生活
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000216/index.m3u8
+#EXTINF:-1 tvg-chno="264" tvg-id="1106" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681264777532288.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001106/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",潍坊高新
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001106/index.m3u8
+#EXTINF:-1 tvg-chno="126" tvg-id="1042" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681316413608704.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001042/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",青州综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001042/index.m3u8
+#EXTINF:-1 tvg-chno="265" tvg-id="1057" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681316413608704.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001057/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",青州文化旅游
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001057/index.m3u8
+#EXTINF:-1 tvg-chno="127" tvg-id="1004" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681290308260864.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001004/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",诸城综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001004/index.m3u8
+#EXTINF:-1 tvg-chno="128" tvg-id="702" group-title="地市县台" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000702/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",寿光综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000702/index.m3u8
+#EXTINF:-1 tvg-chno="266" tvg-id="1045" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681123014251392.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001045/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",寿光蔬菜
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001045/index.m3u8
+#EXTINF:-1 tvg-chno="129" tvg-id="1015" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681111240840064.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001015/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",安丘综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001015/index.m3u8
+#EXTINF:-1 tvg-chno="130" tvg-id="1089" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681356234331136.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001089/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",高密综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001089/index.m3u8
+#EXTINF:-1 tvg-chno="131" tvg-id="1083" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681155302003712.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001083/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",昌邑综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001083/index.m3u8
+#EXTINF:-1 tvg-chno="132" tvg-id="1085" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681061412508672.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001085/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",临朐综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001085/index.m3u8
+#EXTINF:-1 tvg-chno="267" tvg-id="1027" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681087190700800.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001027/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",奎文频道
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001027/index.m3u8
+#EXTINF:-1 tvg-chno="268" tvg-id="1033" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681138365404032.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001033/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",昌乐新闻
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001033/index.m3u8
+#EXTINF:-1 tvg-chno="133" tvg-id="济宁综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681569036538752.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000240/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",济宁综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000240/index.m3u8
+#EXTINF:-1 tvg-chno="134" tvg-id="济宁生活" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681569036538752.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000239/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",济宁生活
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000239/index.m3u8
+#EXTINF:-1 tvg-chno="135" tvg-id="241" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681569036538752.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000241/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",济宁文旅
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000241/index.m3u8
+#EXTINF:-1 tvg-chno="136" tvg-id="1101" group-title="地市县台" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001101/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",济宁高新
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001101/index.m3u8
+#EXTINF:-1 tvg-chno="137" tvg-id="任城综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681371459654400.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001111/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",任城-1
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001111/index.m3u8
+#EXTINF:-1 tvg-chno="138" tvg-id="任城生活" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681371459654400.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001112/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",任城-2
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001112/index.m3u8
+#EXTINF:-1 tvg-chno="139" tvg-id="1051" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681407518086144.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001051/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",兖州综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001051/index.m3u8
+#EXTINF:-1 tvg-chno="140" tvg-id="曲阜综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681463226831872.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001052/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",曲阜综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001052/index.m3u8
+#EXTINF:-1 tvg-chno="141" tvg-id="邹城综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681614196610048.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001038/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",邹城综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001038/index.m3u8
+#EXTINF:-1 tvg-chno="142" tvg-id="1078" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681445073884032.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001078/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",微山综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001078/index.m3u8
+#EXTINF:-1 tvg-chno="143" tvg-id="鱼台综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681633595265792.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001107/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",鱼台综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001107/index.m3u8
+#EXTINF:-1 tvg-chno="144" tvg-id="鱼台生活" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681633595265792.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001108/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",鱼台生活
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001108/index.m3u8
+#EXTINF:-1 tvg-chno="145" tvg-id="1016" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681431027159808.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001016/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",嘉祥综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001016/index.m3u8
+#EXTINF:-1 tvg-chno="146" tvg-id="1116" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681524434310144.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001116/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",汶上综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001116/index.m3u8
+#EXTINF:-1 tvg-chno="147" tvg-id="1081" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681545863009024.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001081/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",泗水综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001081/index.m3u8
+#EXTINF:-1 tvg-chno="148" tvg-id="1075" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681491915871232.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001075/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",梁山综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001075/index.m3u8
+#EXTINF:-1 tvg-chno="149" tvg-id="泰安综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681808409662464.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000269/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",泰安综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000269/index.m3u8
+#EXTINF:-1 tvg-chno="150" tvg-id="270" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681808409662464.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000270/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",泰安经济综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000270/index.m3u8
+#EXTINF:-1 tvg-chno="151" tvg-id="泰山综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681846833681152.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001114/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",泰山
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001114/index.m3u8
+#EXTINF:-1 tvg-chno="152" tvg-id="岱岳综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681740411606016.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001013/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",岱岳
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001013/index.m3u8
+#EXTINF:-1 tvg-chno="154" tvg-id="1029" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681782765687808.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001029/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",新泰新闻
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001029/index.m3u8
+#EXTINF:-1 tvg-chno="153" tvg-id="1066" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681761227936768.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001066/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",新泰乡村
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001066/index.m3u8
+#EXTINF:-1 tvg-chno="155" tvg-id="1039" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681866114896768.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001039/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",肥城综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001039/index.m3u8
+#EXTINF:-1 tvg-chno="157" tvg-id="1071" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681683142578944.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001071/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",宁阳综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001071/index.m3u8
+#EXTINF:-1 tvg-chno="156" tvg-id="1072" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681683142578944.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001072/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",宁阳TV-2
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001072/index.m3u8
+#EXTINF:-1 tvg-chno="158" tvg-id="1001" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681671079760896.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001001/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",东平综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001001/index.m3u8
+#EXTINF:-1 tvg-chno="159" tvg-id="威海新闻" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681898394260480.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00000274/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",威海新闻
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000274/index.m3u8
+#EXTINF:-1 tvg-chno="160" tvg-id="275" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681898394260480.png",威海生活
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000275/index.m3u8
+#EXTINF:-1 tvg-chno="161" tvg-id="乳山综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681877787644672.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001049/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",乳山综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001049/index.m3u8
+#EXTINF:-1 tvg-chno="269" tvg-id="1053" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681980711670656.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001053/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",荣成综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001053/index.m3u8
+#EXTINF:-1 tvg-chno="270" tvg-id="1017" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504681952500782080.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001017/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",文登综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001017/index.m3u8
+#EXTINF:-1 tvg-chno="162" tvg-id="日照新闻" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682048030249728.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00000262/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",日照新闻
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000262/index.m3u8
+#EXTINF:-1 tvg-chno="163" tvg-id="日照科教" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682048030249728.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00000263/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",日照科教
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000263/index.m3u8
+#EXTINF:-1 tvg-chno="164" tvg-id="莒县综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682075561661440.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001014/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",莒县综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001014/index.m3u8
+#EXTINF:-1 tvg-chno="271" tvg-id="1044" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682016845599744.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001044/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",岚山综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001044/index.m3u8
+#EXTINF:-1 tvg-chno="272" tvg-id="1068" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682000210989824.png" catchup="default" catchup-source="http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.tvod.zte.com/223.99.253.7:8081/00/SNM/CHANNEL00001068/index.m3u8?startTime=${(b)yyyyMMdd'T'HHmmss'.00Z'|-08:00}&endTime=${(e)yyyyMMdd'T'HHmmss'.00Z'|-08:00}",五莲新闻
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001068/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/ea2eff201eb9e035904408756139b94415121.png" tvg-chno="165" tvg-id="临沂综合" group-title="地市县台" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000120/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",临沂综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000120/index.m3u8
+#EXTINF:-1 tvg-chno="166" tvg-id="256" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682107383845632.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000256/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",临沂经济生活
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000256/index.m3u8
+#EXTINF:-1 tvg-chno="167" tvg-id="河东综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682264301147136.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001109/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",河东综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001109/index.m3u8
+#EXTINF:-1 tvg-chno="168" tvg-id="1096" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682188279387008.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001096/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",沂南综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001096/index.m3u8
+#EXTINF:-1 tvg-chno="169" tvg-id="1097" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682188279387008.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001097/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",沂南红色影视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001097/index.m3u8
+#EXTINF:-1 tvg-chno="170" tvg-id="沂水综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682228410487552.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001098/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",沂水综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001098/index.m3u8
+#EXTINF:-1 tvg-chno="171" tvg-id="沂水生活" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682228410487552.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001099/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",沂水生活
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001099/index.m3u8
+#EXTINF:-1 tvg-chno="172" tvg-id="兰陵综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682137964516096.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001032/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",兰陵综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001032/index.m3u8
+#EXTINF:-1 tvg-chno="173" tvg-id="兰陵公共" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682137964516096.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001095/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",兰陵公共
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001095/index.m3u8
+#EXTINF:-1 tvg-chno="174" tvg-id="1011" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682286358991744.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001011/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",莒南综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001011/index.m3u8
+#EXTINF:-1 tvg-chno="175" tvg-id="1031" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682300401521664.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001031/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",蒙阴综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001031/index.m3u8
+#EXTINF:-1 tvg-chno="176" tvg-id="1094" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682119778014208.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001094/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",临沭综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001094/index.m3u8
+#EXTINF:-1 tvg-chno="177" tvg-id="德州新闻" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682425177871360.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000206/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",德州新闻综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000206/index.m3u8
+#EXTINF:-1 tvg-chno="178" tvg-id="德州生活" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682425177871360.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000207/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",德州生活
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000207/index.m3u8
+#EXTINF:-1 tvg-chno="179" tvg-id="陵城综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682499198948224.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001082/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",陵城综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001082/index.m3u8
+#EXTINF:-1 tvg-chno="180" tvg-id="禹城综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682475576627968.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001061/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",禹城综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001061/index.m3u8
+#EXTINF:-1 tvg-chno="181" tvg-id="禹城综艺" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682475576627968.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001062/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",禹城综艺
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001062/index.m3u8
+#EXTINF:-1 tvg-chno="182" tvg-id="1003" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682384694448896.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001003/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",宁津综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001003/index.m3u8
+#EXTINF:-1 tvg-chno="183" tvg-id="1104" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682326737556480.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001104/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",临邑1
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001104/index.m3u8
+#EXTINF:-1 tvg-chno="184" tvg-id="齐河综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682505775616768.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001056/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",齐河综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001056/index.m3u8
+#EXTINF:-1 tvg-chno="185" tvg-id="夏津综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682343028233216.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001069/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",夏津综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001069/index.m3u8
+#EXTINF:-1 tvg-chno="186" tvg-id="夏津公共" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682343028233216.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001070/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",夏津公共
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001070/index.m3u8
+#EXTINF:-1 tvg-chno="273" tvg-id="1059" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682456740008832.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001059/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",武城综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001059/index.m3u8
+#EXTINF:-1 tvg-chno="274" tvg-id="1064" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682400674747264.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001064/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",平原综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001064/index.m3u8
+#EXTINF:-1 tvg-chno="187" tvg-id="聊城综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682535488066560.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000250/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",聊城综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000250/index.m3u8
+#EXTINF:-1 tvg-chno="188" tvg-id="聊城民生" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682535488066560.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000251/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",聊城民生
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000251/index.m3u8
+#EXTINF:-1 tvg-chno="189" tvg-id="1119" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682511073022720.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001119/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",东昌综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001119/index.m3u8
+#EXTINF:-1 tvg-chno="190" tvg-id="1048" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682558447686656.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001048/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",茌平综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001048/index.m3u8
+#EXTINF:-1 tvg-chno="191" tvg-id="1103" group-title="地市县台" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001103/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",临清综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001103/index.m3u8
+#EXTINF:-1 tvg-chno="192" tvg-id="1047" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682565489922816.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001047/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",莘县综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001047/index.m3u8
+#EXTINF:-1 tvg-chno="193" tvg-id="1093" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682517582582784.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001093/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",东阿综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001093/index.m3u8
+#EXTINF:-1 tvg-chno="194" tvg-id="1040" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682525807612672.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001040/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",冠县综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001040/index.m3u8
+#EXTINF:-1 tvg-chno="195" tvg-id="滨州新闻" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682601426719744.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000220/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",滨州新闻
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000220/index.m3u8
+#EXTINF:-1 tvg-chno="196" tvg-id="滨州民生" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682601426719744.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000221/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",滨州民生
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000221/index.m3u8
+#EXTINF:-1 tvg-chno="197" tvg-id="1058" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682618145215488.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001058/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",邹平综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001058/index.m3u8
+#EXTINF:-1 tvg-chno="198" tvg-id="惠民综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682579717001984.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001009/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",惠民综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001009/index.m3u8
+#EXTINF:-1 tvg-chno="199" tvg-id="1036" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682624185013248.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001036/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",阳信综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001036/index.m3u8
+#EXTINF:-1 tvg-chno="200" tvg-id="无棣综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682586348196736.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001024/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",无棣综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001024/index.m3u8
+#EXTINF:-1 tvg-chno="275" tvg-id="沾化综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682592899699456.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001035/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",沾化综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001035/index.m3u8
+#EXTINF:-1 tvg-chno="276" tvg-id="1102" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682571936568320.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001102/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",博兴综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001102/index.m3u8
+#EXTINF:-1 tvg-chno="201" tvg-id="菏泽-1" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682677599474560.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000232/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",菏泽一套
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000232/index.m3u8
+#EXTINF:-1 tvg-chno="202" tvg-id="菏泽-2" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682677599474560.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000234/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",菏泽二套
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000234/index.m3u8
+#EXTINF:-1 tvg-chno="203" tvg-id="定陶综合" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682661057139712.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001063/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",定陶TV
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001063/index.m3u8
+#EXTINF:-1 tvg-chno="204" tvg-id="1079" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682637724226560.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001079/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",单县综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001079/index.m3u8
+#EXTINF:-1 tvg-chno="205" tvg-id="1046" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682666903999488.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001046/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",巨野综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001046/index.m3u8
+#EXTINF:-1 tvg-chno="206" tvg-id="1041" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682696478036736.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001041/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",郓城综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001041/index.m3u8
+#EXTINF:-1 tvg-chno="207" tvg-id="1084" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682702731744128.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001084/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",鄄城综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001084/index.m3u8
+#EXTINF:-1 tvg-chno="208" tvg-id="1065" group-title="地市县台" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682630598103808.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001065/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",东明TV-1
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001065/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/973b70f7186688108ed0c635ff972c2141172.png" tvg-chno="209" tvg-id="优优宝贝" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000641/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",优优宝贝
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000641/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/b81c9fb1549f1290bc606d482af0977c22449.png" tvg-chno="210" tvg-id="卡酷少儿" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000661/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",卡酷少儿
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000661/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/87deb51495b81b0a705b3701ad6438bd23841.png" tvg-chno="211" tvg-id="嘉佳卡通" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000074/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",嘉佳卡通
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000074/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/14a16a5ce2678b68b62f7e16f080e2df28831.png" tvg-chno="212" tvg-id="动漫秀场" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002000/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",动漫秀场
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002000/index.m3u8
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503300493844155648.png" tvg-chno="213" tvg-id="金鹰纪实" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000334/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",金鹰纪实
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000334/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/caad2122feddf40a387de22f848da67226031.png" tvg-chno="214" tvg-id="北京纪实科教" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000332/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",北京纪实科教
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000332/index.m3u8
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503297513346567424.png" tvg-chno="215" tvg-id="求索纪录" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000667/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",求索纪录
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000667/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/3aa2f28f4d128f08a86108177a98fe5e7279.png" tvg-chno="216" tvg-id="书画" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000651/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",书画
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000651/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/05252db44517271f4d52d54e46d5e69630040.png" tvg-chno="217" tvg-id="文物宝库" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000658/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",文物宝库
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000658/index.m3u8
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503297449786084608.png" tvg-chno="218" tvg-id="梨园" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000656/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",梨园频道
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000656/index.m3u8
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503297649606921984.png" tvg-chno="219" tvg-id="武术世界" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000657/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",武术世界
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000657/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/04d0c41c5edd3a1a93f569312be86d3083129.png" tvg-chno="220" tvg-id="四海钓鱼" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000674/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",四海钓鱼
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000674/index.m3u8
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503297394756816640.png" tvg-chno="221" tvg-id="快乐垂钓" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000648/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",快乐垂钓
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000648/index.m3u8
+#EXTINF:-1 tvg-logo="https://xximg1.meitudata.com/wechat-program/6b0dae337309dhne0uc4eg9987.png" tvg-chno="222" tvg-id="汽摩" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000711/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",汽摩
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000711/index.m3u8
+#EXTINF:-1 tvg-logo="https://img1.tuhu.org/comment/EWx6b27C5LjW8-Erai85tQ_w200_h90.png@100Q.png" tvg-chno="223" tvg-id="财富天下" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000607/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",财富天下
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000607/index.m3u8
+#EXTINF:-1 tvg-logo="https://xiangce-1251040110.file.myqcloud.com/images/81/agressor/2026/12/pd7zufsy1Nn9hgF2alE51mEwG29HRn.png" tvg-chno="224" tvg-id="环球旅游" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000643/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",Global 环球旅游
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000643/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/d2e5dc37f680699ad201f500358096bf30260.png" tvg-chno="225" tvg-id="中国交通" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000073/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",中国交通
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000073/index.m3u8
+#EXTINF:-1 tvg-logo="https://xximg1.meitudata.com/wechat-program/6b0dad9ea9b4drx5egab7z1984.png" tvg-chno="226" tvg-id="法治天地" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002010/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",法治天地
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002010/index.m3u8
+#EXTINF:-1 tvg-logo="https://xiangce-1251040110.file.myqcloud.com/images/81/agressor/2026/12/GZ6x86mPMnwf8za0OCFm0wes9za0pM.png" tvg-chno="227" tvg-id="精彩影视" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002012/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",精彩影视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002012/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/572d033a9e72678cda4c8b58e3a67aed21994.png" tvg-chno="228" tvg-id="乐游" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002016/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",乐游
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002016/index.m3u8
+#EXTINF:-1 tvg-logo="https://img1.tuhu.org/comment/m3gz34vqGMgEf3sC32iyUA_w300_h180.png@100Q.png" tvg-chno="229" tvg-id="金色学堂" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002018/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",金色学堂
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002018/index.m3u8
+#EXTINF:-1 tvg-logo="https://xiangce-1251040110.file.myqcloud.com/images/81/agressor/2026/12/FJk6zKQAqWsWYQssJ70ntY3QUokm6M.png" tvg-chno="230" tvg-id="生活时尚" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002019/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",生活时尚
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002019/index.m3u8
+#EXTINF:-1 tvg-logo="https://img3.tuhu.org/comment/HTwpfvbRzf0zRLRUFse15A_w300_h180.png@100Q.png" tvg-chno="231" tvg-id="都市剧场" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002022/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",都市剧场
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002022/index.m3u8
+#EXTINF:-1 tvg-logo="https://qnm.hunliji.com/Fru-wq2k7io2mb100VFs4HyEpOvC" tvg-chno="232" tvg-id="游戏风云" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002024/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",游戏风云
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002024/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/bd20f798238c73946c28aee3a4ebeb0514728.png" tvg-chno="233" tvg-id="东方财经" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002025/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",东方财经
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002025/index.m3u8
+#EXTINF:-1 tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261201/1503300497518366336.png" tvg-chno="234" tvg-id="金鹰卡通" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002027/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",金鹰卡通
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002027/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/cc3c8660b4a90003ffee6cdf8749405316164.png" tvg-chno="235" tvg-id="家庭影院" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002028/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",家庭影院
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002028/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/90ad7720732f2509ee26c1b0146ece1b10905.png" tvg-chno="236" tvg-id="2029" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002029/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",影迷电影
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002029/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/c4acfd2a96a614dc6c3228998933cbf020872.png" tvg-chno="237" tvg-id="2030" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002030/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",动作电影
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002030/index.m3u8
+#EXTINF:-1 tvg-logo="https://xiangce-1251040110.file.myqcloud.com/images/81/agressor/2026/12/ep38X63JjsGQQ3j3s0XX3sOpsDJA4m.png" tvg-chno="238" tvg-id="2031" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002031/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",短剧
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002031/index.m3u8
+#EXTINF:-1 tvg-logo="https://xiangce-1251040110.file.myqcloud.com/images/81/agressor/2026/12/Y53lO4ic9q3c5hC3c0z53QlIh543CL.png" tvg-chno="239" tvg-id="2032" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002032/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",热血剧场
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002032/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/8a128c1b577d335ffbb087993ffb925b25986.png" tvg-chno="240" tvg-id="3001" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00003001/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",山东经济广播
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00003001/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/49f7c74b194ed1a5618498f1110a490e25695.png" tvg-chno="241" tvg-id="3002" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00003002/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",山东交通广播
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00003002/index.m3u8
+#EXTINF:-1 tvg-logo="https://xiangce-1251040110.file.myqcloud.com/images/81/agressor/2026/12/gL3t75z6M7mo7m75MoHlstsY52bm2s.png" tvg-chno="242" tvg-id="2033" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002033/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",电影大片
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002033/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/c0012ca1433b11dba15e4416354d126030738.png" tvg-chno="243" tvg-id="优漫卡通" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000049/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",优漫卡通
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000049/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/85069551aca0e80b01670ed5f04bb8ee5126.png" tvg-chno="244" tvg-id="CGTN" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000352/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CGTN
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000352/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/027b5a3525fb40e0d7bdbbc12436c18833470.png" tvg-chno="245" tvg-id="CGTN纪录" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000353/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CGTN英文记录
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000353/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/edfddf30d79655cfc9347e4b2fe2c5eb16655.png" tvg-chno="246" tvg-id="CGTN西语" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000354/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CGTN西班牙语
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000354/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/1dd005791487af003dfb750bec373a6017650.png" tvg-chno="247" tvg-id="CGTN法语" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000355/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CGTN法语
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000355/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/f264af69653f493de5c542d2ec26124318287.png" tvg-chno="248" tvg-id="CGTN俄语" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000357/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CGTN 俄语
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000357/index.m3u8
+#EXTINF:-1 tvg-logo="https://img.meituan.net/content/8de7c97fe61b4008b05cfee53797834f17856.png" tvg-chno="249" tvg-id="CGTN阿语" group-title="其他" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000356/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",CGTN 阿拉伯语
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000356/index.m3u8
+#EXTINF:-1 tvg-chno="250" tvg-id="671" group-title="其他" tvg-logo="https://d040779c2cd49.cdn.sohucs.com/pic/20261204/1504682712034710400.png" catchup="default" catchup-source="http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000671/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",EETV生态环境
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000671/index.m3u8
