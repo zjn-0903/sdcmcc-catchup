@@ -1,27 +1,15 @@
-# 山东IPTV 手机版 · 节目单定时瘦身
-#
-# 放在 zjn-0903/sdcmcc 仓库的 .github/workflows/epg.yml
-#
-# 它每 8 小时做一次：
-#   1. 从 jsDelivr 拿 sggc 的完整节目单（3.9 MB / 598 频道）
-#   2. 用仓库里的 playlist.m3u 瘦身，只留我们 282 个台里能对上的 152 个频道（~282 KB）
-#   3. 有变化就提交到 epg/sdcmcc-epg.xml.gz
-#
-# 客户端拿到的永远是 ≤8 小时前的节目单，体积却只有 1/14 —— 够实时、也够轻。
-# Actions 跑在 GitHub 的服务器上，回源 raw.githubusercontent 是内网级速度，不会像国内那样卡。
-#
-# 客户端那边把清单头部改成：
-#   #EXTM3U x-tvg-url="https://cdn.jsdelivr.net/gh/zjn-0903/sdcmcc@main/epg/sdcmcc-epg.xml.gz"
-# （或者改 APK 里的 sdcmcc_epg_url；客户端启动时会探一次，通就用它）
-
 name: epg
+
+# 山东IPTV 手机版 · 节目单同步（每 8 小时）
+#
+# 直接把 sggc 的原版节目单同步到 epg/sdcmcc-epg.xml.gz（不瘦身）。
+# 原版是标准 XMLTV（每条 programme 都有完整 title/desc 与闭合标签），
+# 客户端已验证可解析 12 万条；瘦身版曾出现"只解析出 1 条"的问题，故不再裁切。
 
 on:
   schedule:
-    # 每 8 小时一次（UTC）：北京时间 08:17 / 16:17 / 00:17。
-    # 注意 GitHub 的定时任务在高峰期可能延迟几分钟到十几分钟。
     - cron: "17 */8 * * *"
-  workflow_dispatch: {}   # 也可以在 Actions 页面手动点一下
+  workflow_dispatch: {}
 
 permissions:
   contents: write
@@ -31,65 +19,33 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  trim:
+  sync:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
-      - name: 下载并瘦身
+      - name: 下载 sggc 节目单（原样）
         run: |
-          python tools/trim_epg.py \
-            --playlist playlist-catchup.m3u \
-            --source "https://gcore.jsdelivr.net/gh/sggc/SD-EPG@main/EPG/sggc-desc.xml.gz" \
-            --out epg/sdcmcc-epg.xml.gz
-
-      # 先自检再提交：源挂了/格式变了的时候，坏文件绝不能进仓库
-      - name: 产物自检
-        run: |
-          size=$(stat -c%s epg/sdcmcc-epg.xml.gz)
-          echo "产物 $size 字节"
-          if [ "$size" -lt 50000 ]; then
-            echo "::error::节目单异常偏小（$size 字节），可能是源出错，未提交"
+          mkdir -p epg
+          curl -fsSL --retry 3 --retry-delay 5 --max-time 300 \
+            "https://gcore.jsdelivr.net/gh/sggc/SD-EPG@main/EPG/sggc-desc.xml.gz" \
+            -o epg/sdcmcc-epg.xml.gz
+          size=\$(stat -c%s epg/sdcmcc-epg.xml.gz)
+          echo "产物 \$size 字节"
+          if [ "\$size" -lt 1000000 ]; then
+            echo "::error::节目单异常偏小（\$size 字节），未提交"
             exit 1
           fi
 
       - name: 提交（没变化就不提交）
-        id: commit
         run: |
           git config user.name  "sdcmcc-epg-bot"
           git config user.email "sdcmcc-epg-bot@users.noreply.github.com"
           git add epg/sdcmcc-epg.xml.gz
           if git diff --staged --quiet; then
             echo "节目单没有变化，跳过提交"
-            echo "changed=0" >> "$GITHUB_OUTPUT"
           else
-            git commit -m "epg: 自动更新 $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git commit -m "epg: 自动更新 \$(date -u '+%Y-%m-%d %H:%M UTC')"
             git push
-            echo "changed=1" >> "$GITHUB_OUTPUT"
           fi
-
-      # ---------------------------------------------------------------------
-      # 关键一步：清 jsDelivr 的边缘缓存。
-      #
-      # jsDelivr 对这个文件给的响应头是 `Cache-Control: public, max-age=604800, s-maxage=43200` ——
-      # 也就是它的 CDN 边缘节点可以把同一份副本缓存 **12 小时**。不清理的话：
-      # 你这边 Actions 已经提交了新的，客户端拿到的可能还是 12 小时前的旧文件，
-      # "看起来同步了、节目单却没变"就是这么来的。
-      #
-      # 提交后调一次 purge 接口即可（实测返回 {"status":"finished"}）：
-      #   https://purge.jsdelivr.net/gh/<用户>/<仓库>@<分支>/<路径>
-      # ---------------------------------------------------------------------
-      - name: 清 jsDelivr 缓存
-        if: steps.commit.outputs.changed == '1'
-        run: |
-          URL="https://purge.jsdelivr.net/gh/${{ github.repository }}@main/epg/sdcmcc-epg.xml.gz"
-          echo "purge $URL"
-          for i in 1 2 3; do
-            out=$(curl -sS --max-time 30 "$URL") && echo "$out" && break
-            echo "第 $i 次失败，重试"; sleep 5
-          done
