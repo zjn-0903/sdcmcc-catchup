@@ -40,10 +40,10 @@ jobs:
 
       - name: 产物自检
         run: |
-          size=\$(stat -c%s epg/sdcmcc-epg.xml.gz)
-          echo "产物 \$size 字节"
-          if [ "\$size" -lt 500000 ]; then
-            echo "::error::节目单异常偏小（\$size 字节），未提交"
+          size=$(stat -c%s epg/sdcmcc-epg.xml.gz)
+          echo "产物 $size 字节"
+          if [ "$size" -lt 500000 ]; then
+            echo "::error::节目单异常偏小（$size 字节），未提交"
             exit 1
           fi
 
@@ -55,6 +55,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "节目单没有变化，跳过提交"
           else
-            git commit -m "epg: 自动更新 \$(date -u '+%Y-%m-%d %H:%M UTC')"
+            git commit -m "epg: 自动更新 $(date -u '+%Y-%m-%d %H:%M UTC')"
             git push
           fi
